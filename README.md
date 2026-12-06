@@ -1,2 +1,2 @@
 # REM-Reconnaissance-Ecriture-Manuscrite
-Architecture CNN-BiLSTM-CTC from scratch pour la reconnaissance et la transcription de noms et de prénoms
+Modèle from scratch utilisant l'architecture CNN-BiLSTM-CTC pour la reconnaissance et la transcription de noms et de prénoms
